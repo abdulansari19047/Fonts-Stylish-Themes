@@ -28,18 +28,18 @@ class MainActivity : Activity() {
             setTextColor(Color.parseColor("#00F0FF"))
         })
         layout.addView(TextView(this).apply {
-            text = "Step 1: Keyboard ON karein\nStep 2: Neon Keyboard chunein\nStep 3: Kisi app mein type karke dekhein"
+            text = "Step 1: Enable Neon Keyboard\nStep 2: Select Neon Keyboard\nStep 3: Open any app and start typing"
             textSize = 16f
             gravity = Gravity.CENTER
             setTextColor(Color.WHITE)
             setPadding(0, 40, 0, 40)
         })
         layout.addView(Button(this).apply {
-            text = "1. Keyboard ON karein"
+            text = "1. Enable Keyboard"
             setOnClickListener { startActivity(Intent(Settings.ACTION_INPUT_METHOD_SETTINGS)) }
         })
         layout.addView(Button(this).apply {
-            text = "2. Keyboard chunein"
+            text = "2. Select Keyboard"
             setOnClickListener {
                 val imm = getSystemService(INPUT_METHOD_SERVICE) as InputMethodManager
                 imm.showInputMethodPicker()
